@@ -3,12 +3,12 @@
     <channel>
         <title>Jobsworth</title>
         <item>
-            <title>0.1.2</title>
-            <pubDate>Sun, 27 Dec 2026 12:07:20 +0000</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <title>0.1.3</title>
+            <pubDate>Sun, 27 Dec 2026 19:16:00 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/common-era-uk/jobsworth-releases/releases/download/v0.1.2/Jobsworth-0.1.2.zip" length="4368495" type="application/octet-stream" sparkle:edSignature="hAyn4PSVQuZPpZYXFD6dhk1bWCtRxz2E3i4QHiZhqZkzX78fhKam1zzrRi9yNJIVL8n4lrOEiiQMWWt8Y72ZCg=="/>
+            <enclosure url="https://github.com/common-era-uk/jobsworth-releases/releases/download/v0.1.3/Jobsworth-0.1.3.zip" length="4368442" type="application/octet-stream" sparkle:edSignature="hb6CpA9lGJA94TLn2++4UJJ8QSNbGFqBWlRBY0mOIFjzyVX8EOPGr63Chgo6arVXY90psho9+Oy5bahsYKLyDg=="/>
         </item>
     </channel>
 </rss>
